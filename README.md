@@ -1,6 +1,6 @@
-# Engenharia de Dados aplicada à Experimentação A/B
+# Arquitetura de Dados aplicada à Experimentação A/B
 
-Pipeline de engenharia de dados aplicado à experimentação A/B, utilizando Python, PySpark e Databricks. Contempla persistência de grupos experimentais, segmentação por chaves compostas, processamento de arquivos, integração entre sistemas, auditoria e validação de dados. Reprodução técnica com dados sintéticos.
+Pipeline de arquitetura de dados aplicado à experimentação A/B, utilizando Python, PySpark e Databricks. Contempla persistência de grupos experimentais, segmentação por chaves compostas, processamento de arquivos, integração entre sistemas, auditoria e validação de dados. Reprodução técnica com dados sintéticos.
 
 ![Python](https://img.shields.io/badge/Python-3.10+-3776AB?logo=python&logoColor=white)
 ![PySpark](https://img.shields.io/badge/PySpark-3.5-E25A1C?logo=apachespark&logoColor=white)
