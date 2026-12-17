@@ -97,4 +97,4 @@ Os notebooks são scripts Python com `main(spark, ...)`. No Databricks, os parâ
 
 ## Uso de IA
 
-O código original foi desenvolvido com apoio de IA generativa. As regras de negócio, a arquitetura, a revisão e a validação foram conduzidas por mim. Esta reprodução também foi construída com apoio de IA, e o que ela afirma é verificado pelos testes e pelas execuções descritas acima.
+O código original foi desenvolvido com apoio de IA generativa. As regras de negócio, a arquitetura, a revisão e a validação foram conduzidas por mim. 
